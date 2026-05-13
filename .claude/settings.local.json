@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -nA1 '\"gating\"' /Users/aptrashev/stopmina3/src/data/slides.json)",
+      "Bash(echo \"exit:$?\")"
+    ]
+  }
+}

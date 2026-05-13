@@ -1,0 +1,2363 @@
+{
+  "meta": {
+    "title": "Обучающий курс по безопасности",
+    "totalSlides": 52,
+    "version": 1
+  },
+  "slides": [
+    {
+      "id": "001",
+      "order": 1,
+      "_sourceBase": "001",
+      "type": "standalone",
+      "image": "001.png",
+      "hotspots": [
+        {
+          "id": "firstName",
+          "type": "input",
+          "field": "firstName",
+          "zone": {
+            "x": 76.75,
+            "y": 24.95,
+            "w": 18.53,
+            "h": 7.14
+          },
+          "maxLength": 30,
+          "placeholder": "Имя",
+          "style": {
+            "fontSize": "1.6vw",
+            "fontWeight": "bold",
+            "color": "#3b2416",
+            "textAlign": "center",
+            "background": "#ffffff",
+            "border": "2px solid #3b2416",
+            "borderRadius": "9999px",
+            "placeholderColor": "#a08c7a"
+          }
+        },
+        {
+          "id": "lastName",
+          "type": "input",
+          "field": "lastName",
+          "zone": {
+            "x": 76.99,
+            "y": 36.45,
+            "w": 18.53,
+            "h": 7.14
+          },
+          "maxLength": 30,
+          "placeholder": "Фамилия",
+          "style": {
+            "fontSize": "1.6vw",
+            "fontWeight": "bold",
+            "color": "#3b2416",
+            "textAlign": "center",
+            "background": "#ffffff",
+            "border": "2px solid #3b2416",
+            "borderRadius": "9999px",
+            "placeholderColor": "#a08c7a"
+          }
+        },
+        {
+          "id": "genderLabel",
+          "type": "label",
+          "text": "Какой у тебя пол?",
+          "zone": {
+            "x": 76,
+            "y": 48,
+            "w": 22,
+            "h": 6
+          },
+          "style": {
+            "fontSize": "1.4vw",
+            "fontWeight": "bold",
+            "color": "#3b2416",
+            "textAlign": "center"
+          }
+        },
+        {
+          "id": "genderM",
+          "type": "radio",
+          "field": "gender",
+          "value": "M",
+          "label": "М",
+          "zone": {
+            "x": 78,
+            "y": 56,
+            "w": 8.5,
+            "h": 9
+          },
+          "style": {
+            "fontSize": "2vw",
+            "fontWeight": "bold",
+            "color": "#3b2416",
+            "background": "#ffffff",
+            "border": "2px solid #3b2416",
+            "borderRadius": "9999px"
+          },
+          "selectedBackground": "#3b82f6",
+          "selectedColor": "#ffffff"
+        },
+        {
+          "id": "genderF",
+          "type": "radio",
+          "field": "gender",
+          "value": "F",
+          "label": "Ж",
+          "zone": {
+            "x": 88,
+            "y": 56,
+            "w": 8.5,
+            "h": 9
+          },
+          "style": {
+            "fontSize": "2vw",
+            "fontWeight": "bold",
+            "color": "#3b2416",
+            "background": "#ffffff",
+            "border": "2px solid #3b2416",
+            "borderRadius": "9999px"
+          },
+          "selectedBackground": "#ec4899",
+          "selectedColor": "#ffffff"
+        }
+      ],
+      "gating": {
+        "type": "fieldsFilled",
+        "fields": [
+          "firstName",
+          "lastName",
+          "gender"
+        ]
+      }
+    },
+    {
+      "id": "002",
+      "order": 2,
+      "_sourceBase": "002",
+      "type": "standalone",
+      "image": "002.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "003",
+      "order": 3,
+      "_sourceBase": "003",
+      "type": "standalone",
+      "image": "003.png",
+      "hotspots": [
+        {
+          "id": "h-moy560jk",
+          "type": "click",
+          "zone": {
+            "x": 22.2,
+            "y": 80.62,
+            "w": 35.85,
+            "h": 17.2
+          },
+          "action": {
+            "type": "openLink",
+            "url": "https://rutube.ru/video/c2986ef3e1ef3bb14ae745598b173cc6/?r=a",
+            "target": "_blank"
+          }
+        }
+      ],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "004",
+      "order": 4,
+      "_sourceBase": "004",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "004_1.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-2",
+          "image": "004_2.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-3",
+          "image": "004_4.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-4",
+          "image": "004_3.png",
+          "hotspots": []
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [
+        {
+          "id": "h-mo5p51k3",
+          "type": "click",
+          "zone": {
+            "x": 39.74,
+            "y": 75.05,
+            "w": 24.08,
+            "h": 12.64
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-2"
+          }
+        },
+        {
+          "id": "h-mo5p53jz",
+          "type": "click",
+          "zone": {
+            "x": 70.36,
+            "y": 74.9,
+            "w": 23.75,
+            "h": 12.75
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-3"
+          }
+        },
+        {
+          "id": "h-mo8kiol3",
+          "type": "click",
+          "zone": {
+            "x": 8.53,
+            "y": 74.65,
+            "w": 23.97,
+            "h": 12.85
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-4"
+          }
+        }
+      ],
+      "gating": {
+        "type": "allStatesVisited"
+      }
+    },
+    {
+      "id": "005",
+      "order": 5,
+      "_sourceBase": "005",
+      "type": "standalone",
+      "image": "005.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "006",
+      "order": 6,
+      "_sourceBase": "006",
+      "type": "standalone",
+      "image": "006.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "007",
+      "order": 7,
+      "_sourceBase": "007",
+      "type": "standalone",
+      "image": "007.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "008",
+      "order": 8,
+      "_sourceBase": "008",
+      "type": "standalone",
+      "image": "008.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "009",
+      "order": 9,
+      "_sourceBase": "009",
+      "type": "standalone",
+      "image": "009.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "010",
+      "order": 10,
+      "_sourceBase": "010",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "010.png",
+          "hotspots": [
+            {
+              "id": "open-1",
+              "type": "click",
+              "zone": {
+                "x": 88.64,
+                "y": 28.36,
+                "w": 3.99,
+                "h": 7.08
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-1"
+              }
+            },
+            {
+              "id": "open-2",
+              "type": "click",
+              "zone": {
+                "x": 88.84,
+                "y": 41.12,
+                "w": 4.03,
+                "h": 6.63
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-2"
+              }
+            },
+            {
+              "id": "open-3",
+              "type": "click",
+              "zone": {
+                "x": 89.09,
+                "y": 53.25,
+                "w": 3.42,
+                "h": 5.75
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-3"
+              }
+            },
+            {
+              "id": "open-4",
+              "type": "click",
+              "zone": {
+                "x": 89.17,
+                "y": 64.94,
+                "w": 3.34,
+                "h": 5.87
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-1",
+          "image": "010_1.png",
+          "hotspots": [
+            {
+              "id": "close-1",
+              "type": "click",
+              "zone": {
+                "x": 88.64,
+                "y": 28.36,
+                "w": 3.99,
+                "h": 7.08
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-2",
+          "image": "010_2.png",
+          "hotspots": [
+            {
+              "id": "close-2",
+              "type": "click",
+              "zone": {
+                "x": 88.64,
+                "y": 28.36,
+                "w": 3.99,
+                "h": 7.08
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-3",
+          "image": "010_3.png",
+          "hotspots": [
+            {
+              "id": "close-3",
+              "type": "click",
+              "zone": {
+                "x": 88.64,
+                "y": 28.36,
+                "w": 3.99,
+                "h": 7.08
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-4",
+          "image": "010_4.png",
+          "hotspots": [
+            {
+              "id": "close-4",
+              "type": "click",
+              "zone": {
+                "x": 88.64,
+                "y": 28.36,
+                "w": 3.99,
+                "h": 7.08
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "011",
+      "order": 11,
+      "_sourceBase": "011",
+      "type": "standalone",
+      "image": "011.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "012",
+      "order": 12,
+      "_sourceBase": "012",
+      "type": "standalone",
+      "image": "012.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "013",
+      "order": 13,
+      "_sourceBase": "013",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "013_1.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-2",
+          "image": "013_2.png",
+          "hotspots": []
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [
+        {
+          "id": "h-mo7au6p1",
+          "type": "click",
+          "zone": {
+            "x": 8.1,
+            "y": 73.09,
+            "w": 34.16,
+            "h": 10.99
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-2"
+          }
+        }
+      ],
+      "gating": {
+        "type": "none"
+      },
+      "_hint": "Возможно puzzle — проверь вручную (несколько картинок без базовой)"
+    },
+    {
+      "id": "014",
+      "order": 14,
+      "_sourceBase": "014",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "014_1.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-2",
+          "image": "014_2.png",
+          "hotspots": [
+            {
+              "id": "h-014-to-state3",
+              "type": "click",
+              "zone": {
+                "x": 0,
+                "y": 0,
+                "w": 100,
+                "h": 100
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-3",
+          "image": "014_3.png",
+          "hotspots": [
+            {
+              "id": "h-014-play-drone",
+              "type": "click",
+              "zone": {
+                "x": 35.19,
+                "y": 65.47,
+                "w": 27.57,
+                "h": 10.99
+              },
+              "action": {
+                "type": "playAudio",
+                "src": "/sound/the-sound-of-the-blades-of-a-small-drone.mp3"
+              }
+            }
+          ]
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [
+        {
+          "id": "h-mo7aat91",
+          "type": "click",
+          "zone": {
+            "x": 75.45,
+            "y": 79.09,
+            "w": 23.98,
+            "h": 13.2
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-2"
+          }
+        }
+      ],
+      "gating": {
+        "type": "none"
+      },
+      "_hint": "Возможно puzzle — проверь вручную (несколько картинок без базовой)"
+    },
+    {
+      "id": "015",
+      "order": 15,
+      "_sourceBase": "15",
+      "type": "puzzleGame",
+      "title": "Игра «Собери пазл»",
+      "instruction": "Собери предупреждающий знак из частей. Перетащи кусочки в нужные клетки и нажми «Проверить».",
+      "footer": "Перетягивай нужные части. Расположи их в правильной последовательности. Затем нажми на кнопку, которая светится.",
+      "theme": "purple",
+      "grid": {
+        "cols": 3,
+        "rows": 3
+      },
+      "source": "015_mines.png",
+      "onIncorrect": "returnWrongToStart",
+      "gating": {
+        "type": "puzzleSolved"
+      }
+    },
+    {
+      "id": "015b",
+      "order": 15.5,
+      "_sourceBase": "15",
+      "type": "puzzleGame",
+      "title": "Игра «Собери пазл»",
+      "instruction": "Собери ещё один предупреждающий знак. Перетащи кусочки в нужные клетки и нажми «Проверить».",
+      "footer": "Перетягивай нужные части. Расположи их в правильной последовательности. Затем нажми на кнопку, которая светится.",
+      "theme": "purple",
+      "grid": {
+        "cols": 2,
+        "rows": 3
+      },
+      "preset": "bpla-warning",
+      "onIncorrect": "returnWrongToStart",
+      "gating": {
+        "type": "puzzleSolved"
+      }
+    },
+    {
+      "id": "016",
+      "order": 16,
+      "_sourceBase": "16",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "16.png",
+          "hotspots": [
+            {
+              "id": "open-1",
+              "type": "click",
+              "zone": {
+                "x": 88.6,
+                "y": 31.33,
+                "w": 4.19,
+                "h": 6.82
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-1"
+              }
+            },
+            {
+              "id": "open-2",
+              "type": "click",
+              "zone": {
+                "x": 88.6,
+                "y": 42.58,
+                "w": 4.15,
+                "h": 6.82
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-2"
+              }
+            },
+            {
+              "id": "open-3",
+              "type": "click",
+              "zone": {
+                "x": 88.88,
+                "y": 54.2,
+                "w": 3.79,
+                "h": 6.25
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-3"
+              }
+            },
+            {
+              "id": "open-4",
+              "type": "click",
+              "zone": {
+                "x": 89.05,
+                "y": 68.14,
+                "w": 3.38,
+                "h": 5.24
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-4"
+              }
+            },
+            {
+              "id": "open-5",
+              "type": "click",
+              "zone": {
+                "x": 88.6,
+                "y": 78.48,
+                "w": 4.23,
+                "h": 6.32
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-5"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-1",
+          "image": "16_1.png",
+          "audio": {
+            "src": "/sound/the-sound-of-the-blades-of-a-small-drone.mp3",
+            "volume": 0.5
+          },
+          "hotspots": [
+            {
+              "id": "close-1",
+              "type": "click",
+              "zone": {
+                "x": 88.6,
+                "y": 27.5,
+                "w": 4.19,
+                "h": 6.82
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-2",
+          "image": "16_2.png",
+          "hotspots": [
+            {
+              "id": "close-2",
+              "type": "click",
+              "zone": {
+                "x": 88.6,
+                "y": 27.5,
+                "w": 4.19,
+                "h": 6.82
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-3",
+          "image": "16_3.png",
+          "hotspots": [
+            {
+              "id": "close-3",
+              "type": "click",
+              "zone": {
+                "x": 88.6,
+                "y": 27.5,
+                "w": 4.19,
+                "h": 6.82
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-4",
+          "image": "16_4.png",
+          "hotspots": [
+            {
+              "id": "close-4",
+              "type": "click",
+              "zone": {
+                "x": 88.6,
+                "y": 27.5,
+                "w": 4.19,
+                "h": 6.82
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-5",
+          "image": "16_5.png",
+          "hotspots": [
+            {
+              "id": "close-5",
+              "type": "click",
+              "zone": {
+                "x": 88.6,
+                "y": 27.5,
+                "w": 4.19,
+                "h": 6.82
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "017",
+      "order": 17,
+      "_sourceBase": "17",
+      "type": "selectGame",
+      "image": "17.png",
+      "options": [
+        {
+          "id": "road",
+          "zone": {
+            "x": 28.78,
+            "y": 4.69,
+            "w": 31.31,
+            "h": 39.73
+          },
+          "correct": false,
+          "label": "Открытая дорога"
+        },
+        {
+          "id": "tree",
+          "zone": {
+            "x": 65.02,
+            "y": 4.63,
+            "w": 31.51,
+            "h": 39.8
+          },
+          "correct": true,
+          "label": "Дерево"
+        },
+        {
+          "id": "basement",
+          "zone": {
+            "x": 2.52,
+            "y": 46.45,
+            "w": 29.85,
+            "h": 37.21
+          },
+          "correct": true,
+          "label": "Подвал"
+        },
+        {
+          "id": "busstop",
+          "zone": {
+            "x": 34.93,
+            "y": 46.25,
+            "w": 30.05,
+            "h": 37.21
+          },
+          "correct": false,
+          "label": "Остановка"
+        },
+        {
+          "id": "playground",
+          "zone": {
+            "x": 66.7,
+            "y": 46.33,
+            "w": 29.76,
+            "h": 36.45
+          },
+          "correct": false,
+          "label": "Детская площадка"
+        }
+      ],
+      "checkButton": {
+        "zone": {
+          "x": 80.49,
+          "y": 80.28,
+          "w": 17.63,
+          "h": 13.33
+        },
+        "inactiveOpacity": 0.5
+      },
+      "onIncorrect": "clearWrong",
+      "gating": {
+        "type": "puzzleSolved"
+      }
+    },
+    {
+      "id": "018",
+      "order": 18,
+      "_sourceBase": "18",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "18.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-1",
+          "image": "18_1.png",
+          "hotspots": []
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [
+        {
+          "id": "h-mo8jabes",
+          "type": "click",
+          "zone": {
+            "x": 6.88,
+            "y": 61.02,
+            "w": 38.44,
+            "h": 20.78
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-1"
+          }
+        }
+      ],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "019",
+      "order": 19,
+      "_sourceBase": "19",
+      "type": "standalone",
+      "image": "19.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "020",
+      "order": 20,
+      "_sourceBase": "20",
+      "type": "standalone",
+      "image": "20.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "021",
+      "order": 21,
+      "_sourceBase": "21",
+      "type": "standalone",
+      "image": "21.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "022",
+      "order": 22,
+      "_sourceBase": "22",
+      "type": "standalone",
+      "image": "22.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "023",
+      "order": 23,
+      "_sourceBase": "23",
+      "type": "selectGame",
+      "image": "23.png",
+      "options": [
+        {
+          "id": "signs-fence",
+          "zone": {
+            "x": 28.89,
+            "y": 7.54,
+            "w": 23.25,
+            "h": 39.92
+          },
+          "correct": true,
+          "label": "Таблички у забора (опасно)"
+        },
+        {
+          "id": "kids-football",
+          "zone": {
+            "x": 59.1,
+            "y": 7.66,
+            "w": 22.68,
+            "h": 40.05
+          },
+          "correct": false,
+          "label": "Дети с мячом (безопасно)"
+        },
+        {
+          "id": "signs-road",
+          "zone": {
+            "x": 12.35,
+            "y": 48.9,
+            "w": 22.84,
+            "h": 39.17
+          },
+          "correct": true,
+          "label": "Таблички у моста (опасно)"
+        },
+        {
+          "id": "drone",
+          "zone": {
+            "x": 45.3,
+            "y": 49.22,
+            "w": 21.86,
+            "h": 38.91
+          },
+          "correct": true,
+          "label": "Дрон (опасно)"
+        }
+      ],
+      "checkButton": {
+        "zone": {
+          "x": 72.36,
+          "y": 58.97,
+          "w": 20.52,
+          "h": 16.49
+        },
+        "inactiveOpacity": 0.5
+      },
+      "onIncorrect": "clearWrong",
+      "gating": {
+        "type": "puzzleSolved"
+      }
+    },
+    {
+      "id": "024",
+      "order": 24,
+      "_sourceBase": "24",
+      "type": "standalone",
+      "image": "24.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "025",
+      "order": 25,
+      "_sourceBase": "25",
+      "type": "standalone",
+      "image": "25.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "026",
+      "order": 26,
+      "_sourceBase": "26",
+      "type": "standalone",
+      "image": "26.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "027",
+      "order": 27,
+      "_sourceBase": "27",
+      "type": "standalone",
+      "image": "27.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "028",
+      "order": 28,
+      "_sourceBase": "28",
+      "type": "standalone",
+      "image": "28.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "029",
+      "order": 29,
+      "_sourceBase": "29",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "29.png",
+          "hotspots": [
+            {
+              "id": "open-1",
+              "type": "click",
+              "zone": {
+                "x": 88.88,
+                "y": 33.8,
+                "w": 3.79,
+                "h": 6.25
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-1"
+              }
+            },
+            {
+              "id": "open-2",
+              "type": "click",
+              "zone": {
+                "x": 89.13,
+                "y": 46.05,
+                "w": 3.42,
+                "h": 5.81
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-2"
+              }
+            },
+            {
+              "id": "open-3",
+              "type": "click",
+              "zone": {
+                "x": 88.72,
+                "y": 57.74,
+                "w": 4.11,
+                "h": 6.06
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-1",
+          "image": "29_1.png",
+          "hotspots": [
+            {
+              "id": "close-1",
+              "type": "click",
+              "zone": {
+                "x": 88.77,
+                "y": 30.79,
+                "w": 3.79,
+                "h": 6.25
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-2",
+          "image": "29_2.png",
+          "hotspots": [
+            {
+              "id": "close-2",
+              "type": "click",
+              "zone": {
+                "x": 88.88,
+                "y": 31,
+                "w": 3.79,
+                "h": 6.25
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-3",
+          "image": "29_3.png",
+          "hotspots": [
+            {
+              "id": "close-3",
+              "type": "click",
+              "zone": {
+                "x": 88.88,
+                "y": 29.65,
+                "w": 3.79,
+                "h": 6.25
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "030",
+      "order": 30,
+      "_sourceBase": "30",
+      "type": "selectGame",
+      "image": "30.png",
+      "options": [
+        {
+          "id": "yes",
+          "zone": {
+            "x": 60.58,
+            "y": 51.45,
+            "w": 10.79,
+            "h": 14.28
+          },
+          "correct": false,
+          "label": "ДА"
+        },
+        {
+          "id": "no",
+          "zone": {
+            "x": 82.25,
+            "y": 51.45,
+            "w": 10.91,
+            "h": 14.4
+          },
+          "correct": true,
+          "label": "НЕТ"
+        }
+      ],
+      "checkButton": {
+        "zone": {
+          "x": 57.92,
+          "y": 79.81,
+          "w": 37.29,
+          "h": 12.95
+        },
+        "inactiveOpacity": 0.5
+      },
+      "onIncorrect": "clearAll",
+      "gating": {
+        "type": "puzzleSolved"
+      }
+    },
+    {
+      "id": "031",
+      "order": 31,
+      "_sourceBase": "31",
+      "type": "standalone",
+      "image": "31.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "032",
+      "order": 32,
+      "_sourceBase": "32",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "32.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-1",
+          "image": "32_1.png",
+          "hotspots": []
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [
+        {
+          "id": "h-mo7kzcjc",
+          "type": "click",
+          "zone": {
+            "x": 3.01,
+            "y": 6.57,
+            "w": 96.7,
+            "h": 85.6
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-1"
+          }
+        }
+      ],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "033",
+      "order": 33,
+      "_sourceBase": "33",
+      "type": "selectGame",
+      "image": "33.png",
+      "options": [
+        {
+          "id": "yes",
+          "zone": {
+            "x": 60.5,
+            "y": 51.51,
+            "w": 10.95,
+            "h": 13.58
+          },
+          "correct": false,
+          "label": "ДА"
+        },
+        {
+          "id": "no",
+          "zone": {
+            "x": 82.13,
+            "y": 51.33,
+            "w": 10.99,
+            "h": 13.9
+          },
+          "correct": true,
+          "label": "НЕТ"
+        }
+      ],
+      "checkButton": {
+        "zone": {
+          "x": 57.93,
+          "y": 75.64,
+          "w": 37.42,
+          "h": 10.93
+        },
+        "inactiveOpacity": 0.5
+      },
+      "onIncorrect": "clearAll",
+      "gating": {
+        "type": "puzzleSolved"
+      }
+    },
+    {
+      "id": "034",
+      "order": 34,
+      "_sourceBase": "34",
+      "type": "standalone",
+      "image": "34.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "035",
+      "order": 35,
+      "_sourceBase": "35",
+      "type": "standalone",
+      "image": "35.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "036",
+      "order": 36,
+      "_sourceBase": "36",
+      "type": "standalone",
+      "image": "36.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "037",
+      "order": 37,
+      "_sourceBase": "37",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "37.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-1",
+          "image": "37_1.png",
+          "hotspots": []
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [
+        {
+          "id": "h-mo7l3brx",
+          "type": "click",
+          "zone": {
+            "x": 7,
+            "y": 61.21,
+            "w": 37.91,
+            "h": 19.77
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-1"
+          }
+        }
+      ],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "038",
+      "order": 38,
+      "_sourceBase": "38",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "38.png",
+          "hotspots": [
+            {
+              "id": "open-1",
+              "type": "click",
+              "zone": {
+                "x": 88.8,
+                "y": 31.14,
+                "w": 3.75,
+                "h": 6.7
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-1"
+              }
+            },
+            {
+              "id": "open-2",
+              "type": "click",
+              "zone": {
+                "x": 88.84,
+                "y": 43.02,
+                "w": 3.87,
+                "h": 6.32
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-2"
+              }
+            },
+            {
+              "id": "open-3",
+              "type": "click",
+              "zone": {
+                "x": 88.76,
+                "y": 54.52,
+                "w": 4.03,
+                "h": 6.19
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-3"
+              }
+            },
+            {
+              "id": "open-4",
+              "type": "click",
+              "zone": {
+                "x": 88.72,
+                "y": 65.95,
+                "w": 3.95,
+                "h": 6.19
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-4"
+              }
+            },
+            {
+              "id": "open-5",
+              "type": "click",
+              "zone": {
+                "x": 89.22,
+                "y": 78.61,
+                "w": 3.62,
+                "h": 6.51
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-5"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-1",
+          "image": "38_1.png",
+          "hotspots": [
+            {
+              "id": "close-1",
+              "type": "click",
+              "zone": {
+                "x": 88.8,
+                "y": 31.14,
+                "w": 3.75,
+                "h": 6.7
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-2",
+          "image": "38_2.png",
+          "hotspots": [
+            {
+              "id": "close-2",
+              "type": "click",
+              "zone": {
+                "x": 88.8,
+                "y": 31.14,
+                "w": 3.75,
+                "h": 6.7
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-3",
+          "image": "38_3.png",
+          "hotspots": [
+            {
+              "id": "close-3",
+              "type": "click",
+              "zone": {
+                "x": 88.8,
+                "y": 31.14,
+                "w": 3.75,
+                "h": 6.7
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-4",
+          "image": "38_4.png",
+          "hotspots": [
+            {
+              "id": "close-4",
+              "type": "click",
+              "zone": {
+                "x": 88.8,
+                "y": 31.14,
+                "w": 3.75,
+                "h": 6.7
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-5",
+          "image": "38_5.png",
+          "hotspots": [
+            {
+              "id": "close-5",
+              "type": "click",
+              "zone": {
+                "x": 88.8,
+                "y": 31.35,
+                "w": 3.75,
+                "h": 6.7
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [
+        {
+          "id": "h-mo8jfip2",
+          "type": "click",
+          "zone": {
+            "x": 89.05,
+            "y": 31.78,
+            "w": 3.34,
+            "h": 6.06
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-1"
+          }
+        },
+        {
+          "id": "h-mo8jfot9",
+          "type": "click",
+          "zone": {
+            "x": 88.68,
+            "y": 42.89,
+            "w": 3.95,
+            "h": 6.51
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-2"
+          }
+        },
+        {
+          "id": "h-mo8jfuv3",
+          "type": "click",
+          "zone": {
+            "x": 88.84,
+            "y": 54.58,
+            "w": 3.71,
+            "h": 6.38
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-3"
+          }
+        },
+        {
+          "id": "h-mo8jg015",
+          "type": "click",
+          "zone": {
+            "x": 88.84,
+            "y": 65.82,
+            "w": 3.54,
+            "h": 6.25
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-4"
+          }
+        },
+        {
+          "id": "h-mo8jg503",
+          "type": "click",
+          "zone": {
+            "x": 88.99,
+            "y": 78.6,
+            "w": 3.66,
+            "h": 6.19
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-5"
+          }
+        }
+      ],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "039",
+      "order": 39,
+      "_sourceBase": "39",
+      "type": "standalone",
+      "image": "39.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "040",
+      "order": 40,
+      "_sourceBase": "40",
+      "type": "standalone",
+      "image": "40.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "041",
+      "order": 41,
+      "_sourceBase": "41",
+      "type": "yesNoGame",
+      "image": "41.png",
+      "rows": [
+        {
+          "id": "sasha",
+          "label": "Сама Саша",
+          "yesZone": {
+            "x": 39.76,
+            "y": 22.63,
+            "w": 5.42,
+            "h": 8.09
+          },
+          "noZone": {
+            "x": 45.39,
+            "y": 22.44,
+            "w": 5.42,
+            "h": 8.65
+          },
+          "correct": "no"
+        },
+        {
+          "id": "teacher",
+          "label": "Учитель",
+          "yesZone": {
+            "x": 39.84,
+            "y": 32.38,
+            "w": 5.37,
+            "h": 8.84
+          },
+          "noZone": {
+            "x": 45.43,
+            "y": 32.39,
+            "w": 5.25,
+            "h": 8.91
+          },
+          "correct": "yes"
+        },
+        {
+          "id": "parents",
+          "label": "Родители",
+          "yesZone": {
+            "x": 39.85,
+            "y": 42.9,
+            "w": 5.33,
+            "h": 8.72
+          },
+          "noZone": {
+            "x": 45.39,
+            "y": 42.52,
+            "w": 5.37,
+            "h": 8.65
+          },
+          "correct": "yes"
+        },
+        {
+          "id": "friends",
+          "label": "Друзья Саши",
+          "yesZone": {
+            "x": 39.76,
+            "y": 52.53,
+            "w": 5.37,
+            "h": 8.65
+          },
+          "noZone": {
+            "x": 45.39,
+            "y": 52.6,
+            "w": 5.29,
+            "h": 8.84
+          },
+          "correct": "no"
+        },
+        {
+          "id": "police",
+          "label": "Полиция",
+          "yesZone": {
+            "x": 39.8,
+            "y": 62.28,
+            "w": 5.37,
+            "h": 8.72
+          },
+          "noZone": {
+            "x": 45.39,
+            "y": 62.29,
+            "w": 5.29,
+            "h": 8.53
+          },
+          "correct": "yes"
+        },
+        {
+          "id": "known-adults",
+          "label": "Знакомые взрослые",
+          "yesZone": {
+            "x": 39.76,
+            "y": 73.37,
+            "w": 5.37,
+            "h": 8.78
+          },
+          "noZone": {
+            "x": 45.39,
+            "y": 73.24,
+            "w": 5.29,
+            "h": 8.78
+          },
+          "correct": "yes"
+        },
+        {
+          "id": "strangers",
+          "label": "Незнакомые люди",
+          "yesZone": {
+            "x": 39.68,
+            "y": 83.83,
+            "w": 5.5,
+            "h": 8.53
+          },
+          "noZone": {
+            "x": 45.47,
+            "y": 83.89,
+            "w": 5.25,
+            "h": 8.34
+          },
+          "correct": "no"
+        }
+      ],
+      "checkButton": {
+        "zone": {
+          "x": 62.9,
+          "y": 71.13,
+          "w": 29.48,
+          "h": 14.47
+        },
+        "inactiveOpacity": 0.35
+      },
+      "onIncorrect": "clearWrong",
+      "gating": {
+        "type": "puzzleSolved"
+      }
+    },
+    {
+      "id": "042",
+      "order": 42,
+      "_sourceBase": "42",
+      "type": "standalone",
+      "image": "42.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "043",
+      "order": 43,
+      "_sourceBase": "43",
+      "type": "standalone",
+      "image": "43.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "044",
+      "order": 44,
+      "_sourceBase": "44",
+      "type": "standalone",
+      "image": "44.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "045",
+      "order": 45,
+      "_sourceBase": "45",
+      "type": "standalone",
+      "image": "45.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "046",
+      "order": 46,
+      "_sourceBase": "46",
+      "type": "standalone",
+      "image": "46.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "047",
+      "order": 47,
+      "_sourceBase": "47",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "47.png",
+          "hotspots": [
+            {
+              "id": "open-1",
+              "type": "click",
+              "zone": {
+                "x": 78.38,
+                "y": 30.57,
+                "w": 4.28,
+                "h": 6.06
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-1"
+              }
+            },
+            {
+              "id": "open-2",
+              "type": "click",
+              "zone": {
+                "x": 78.5,
+                "y": 42.01,
+                "w": 4.11,
+                "h": 6.19
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-2"
+              }
+            },
+            {
+              "id": "open-3",
+              "type": "click",
+              "zone": {
+                "x": 78.58,
+                "y": 53.76,
+                "w": 3.99,
+                "h": 5.87
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-3"
+              }
+            },
+            {
+              "id": "open-4",
+              "type": "click",
+              "zone": {
+                "x": 78.54,
+                "y": 64.94,
+                "w": 4.07,
+                "h": 5.87
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-4"
+              }
+            },
+            {
+              "id": "open-5",
+              "type": "click",
+              "zone": {
+                "x": 78.6,
+                "y": 78.23,
+                "w": 4.4,
+                "h": 6.25
+              },
+              "action": {
+                "type": "setState",
+                "state": "state-5"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-1",
+          "image": "47_1.png",
+          "hotspots": [
+            {
+              "id": "close-1",
+              "type": "click",
+              "zone": {
+                "x": 78.38,
+                "y": 30.57,
+                "w": 4.28,
+                "h": 6.06
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-2",
+          "image": "47_2.png",
+          "hotspots": [
+            {
+              "id": "close-2",
+              "type": "click",
+              "zone": {
+                "x": 78.38,
+                "y": 30.57,
+                "w": 4.28,
+                "h": 6.06
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-3",
+          "image": "47_3.png",
+          "hotspots": [
+            {
+              "id": "close-3",
+              "type": "click",
+              "zone": {
+                "x": 78.38,
+                "y": 30.57,
+                "w": 4.28,
+                "h": 6.06
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-4",
+          "image": "47_4.png",
+          "hotspots": [
+            {
+              "id": "close-4",
+              "type": "click",
+              "zone": {
+                "x": 78.38,
+                "y": 30.57,
+                "w": 4.28,
+                "h": 6.06
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "state-5",
+          "image": "47_5.png",
+          "hotspots": [
+            {
+              "id": "close-5",
+              "type": "click",
+              "zone": {
+                "x": 78.38,
+                "y": 30.57,
+                "w": 4.28,
+                "h": 6.06
+              },
+              "action": {
+                "type": "setState",
+                "state": "initial"
+              }
+            }
+          ]
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "048",
+      "order": 48,
+      "_sourceBase": "48",
+      "type": "composite",
+      "states": [
+        {
+          "id": "initial",
+          "image": "48.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-1",
+          "image": "48_1.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-2",
+          "image": "48_2.png",
+          "hotspots": []
+        },
+        {
+          "id": "state-3",
+          "image": "48_3.png",
+          "hotspots": []
+        }
+      ],
+      "initialState": "initial",
+      "hotspots": [
+        {
+          "id": "h-mo7l45g1",
+          "type": "click",
+          "zone": {
+            "x": 16.98,
+            "y": 58.56,
+            "w": 11.2,
+            "h": 9.48
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-1"
+          }
+        },
+        {
+          "id": "h-mo7l4ey4",
+          "type": "click",
+          "zone": {
+            "x": 42.63,
+            "y": 71.45,
+            "w": 10.95,
+            "h": 8.91
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-2"
+          }
+        },
+        {
+          "id": "h-mo7l4owh",
+          "type": "click",
+          "zone": {
+            "x": 67.18,
+            "y": 60.14,
+            "w": 10.99,
+            "h": 9.29
+          },
+          "action": {
+            "type": "setState",
+            "state": "state-3"
+          }
+        }
+      ],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "049",
+      "order": 49,
+      "_sourceBase": "49",
+      "type": "standalone",
+      "image": "49.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "050",
+      "order": 50,
+      "_sourceBase": "50",
+      "type": "mazeGame",
+      "image": "50.png",
+      "title": "Лабиринт",
+      "instruction": "Выбери безопасные стрелки в правильном порядке",
+      "steps": [
+        {
+          "id": "s1",
+          "zone": {
+            "x": 44.47,
+            "y": 23.58,
+            "w": 7,
+            "h": 4.49
+          }
+        },
+        {
+          "id": "s2",
+          "zone": {
+            "x": 41.97,
+            "y": 38.26,
+            "w": 5.94,
+            "h": 8.65
+          }
+        },
+        {
+          "id": "s3",
+          "zone": {
+            "x": 57.88,
+            "y": 53.27,
+            "w": 7.29,
+            "h": 5.43
+          }
+        },
+        {
+          "id": "s4",
+          "zone": {
+            "x": 27.65,
+            "y": 67.61,
+            "w": 5.7,
+            "h": 6.19
+          }
+        },
+        {
+          "id": "s5",
+          "zone": {
+            "x": 43.02,
+            "y": 62.71,
+            "w": 3.99,
+            "h": 4.61
+          }
+        },
+        {
+          "id": "s6",
+          "zone": {
+            "x": 66.62,
+            "y": 53,
+            "w": 5.7,
+            "h": 5.62
+          }
+        },
+        {
+          "id": "s7",
+          "zone": {
+            "x": 76.39,
+            "y": 64.63,
+            "w": 4.23,
+            "h": 8.46
+          }
+        }
+      ],
+      "wrongArrows": [
+        {
+          "id": "w1",
+          "zone": {
+            "x": 51.33,
+            "y": 33.98,
+            "w": 6,
+            "h": 6
+          }
+        },
+        {
+          "id": "w2",
+          "zone": {
+            "x": 57.68,
+            "y": 39.04,
+            "w": 6.43,
+            "h": 5.5
+          }
+        },
+        {
+          "id": "w3",
+          "zone": {
+            "x": 30.71,
+            "y": 48.03,
+            "w": 8.31,
+            "h": 6
+          }
+        },
+        {
+          "id": "w4",
+          "zone": {
+            "x": 32.59,
+            "y": 56.05,
+            "w": 6.03,
+            "h": 9.67
+          }
+        },
+        {
+          "id": "w5",
+          "zone": {
+            "x": 22.67,
+            "y": 77.14,
+            "w": 4.23,
+            "h": 10.11
+          }
+        },
+        {
+          "id": "wrong-mo8k1bzc",
+          "zone": {
+            "x": 77.08,
+            "y": 45.29,
+            "w": 4.15,
+            "h": 9.41
+          }
+        },
+        {
+          "id": "wrong-mo8k1dh5",
+          "zone": {
+            "x": 61.2,
+            "y": 60.9,
+            "w": 6.88,
+            "h": 9.73
+          }
+        },
+        {
+          "id": "wrong-mo8k1f5f",
+          "zone": {
+            "x": 43.81,
+            "y": 68.16,
+            "w": 4.68,
+            "h": 4.93
+          }
+        }
+      ],
+      "gating": {
+        "type": "puzzleSolved"
+      }
+    },
+    {
+      "id": "051",
+      "order": 51,
+      "_sourceBase": "51",
+      "type": "standalone",
+      "image": "51.png",
+      "hotspots": [],
+      "gating": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "certificate",
+      "order": 52,
+      "type": "certificate",
+      "image": "Сертификат.png",
+      "nameZone": {
+        "x": 46.41,
+        "y": 21.25,
+        "w": 40,
+        "h": 8
+      },
+      "_sourceBase": "Сертификат.png"
+    }
+  ]
+}
